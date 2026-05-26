@@ -1,0 +1,42 @@
+[
+    {
+        "url": "https://github.com/m5stack/M5GFX.git",
+        "path": "lib/M5GFX",
+        "branch": "master"
+    },
+    {
+        "url": "https://github.com/m5stack/M5Unified.git",
+        "path": "lib/M5Unified",
+        "branch": "master"
+    },
+    {
+        "url": "https://github.com/Forairaaaaa/mooncake.git",
+        "path": "lib/mooncake",
+        "branch": "main"
+    },
+    {
+        "url": "https://github.com/Forairaaaaa/mooncake_log.git",
+        "path": "lib/mooncake_log",
+        "branch": "main"
+    },
+    {
+        "url": "https://github.com/Forairaaaaa/smooth_ui_toolkit.git",
+        "path": "lib/smooth_ui_toolkit",
+        "branch": "main"
+    },
+    {
+        "url": "https://github.com/lvgl/lvgl.git",
+        "path": "lib/lvgl",
+        "branch": "v9.3.0"
+    },
+    {
+        "url": "https://github.com/m5stack/M5Module-LLM.git",
+        "path": "lib/M5Module-LLM",
+        "branch": "1.7.0"
+    },
+    {
+        "url": "https://github.com/bblanchon/ArduinoJson.git",
+        "path": "lib/ArduinoJson",
+        "branch": "v7.4.2"
+    }
+]

@@ -1,0 +1,12 @@
+.pio
+.vscode
+
+# lib
+lib/lvgl
+lib/M5GFX
+lib/M5Unified
+lib/mooncake
+lib/mooncake_log
+lib/smooth_ui_toolkit
+lib/M5Module-LLM
+lib/ArduinoJson
